@@ -47,7 +47,7 @@ def task_01(filepath):
     xmax = struct.unpack('<d', header_bytes[52:60])[0]
     ymax = struct.unpack('<d', header_bytes[60:68])[0]
     
-    # Displaying the output cleanly for your lab demonstration
+    # Displaying the output cleanly
     print(f"File Code:       {file_code} (Standard ESRI: 9994)")
     print(f"File Size:       {file_length_bytes:,} bytes")
     print(f"Version:         {version}")
