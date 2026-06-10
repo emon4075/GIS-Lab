@@ -39,7 +39,6 @@ def task_01(filepath):
         18: "MultiPointZ"
     }
     shape_type_str = shape_types.get(shape_type_code, f"Unknown Code ({shape_type_code})")
-    
     # 5. Byte 36-67: Bounding Box (Little Endian double-precision floats: '<d')
     # Each double is 8 bytes.
     xmin = struct.unpack('<d', header_bytes[36:44])[0]
@@ -53,14 +52,14 @@ def task_01(filepath):
     print(f"Version:         {version}")
     print(f"Shape Type:      {shape_type_str} (Code: {shape_type_code})")
     print("\nBounding Box Extent:")
-    print(f"  Xmin (Longitude): {xmin:.6f}°")
-    print(f"  Ymin (Latitude):  {ymin:.6f}°")
-    print(f"  Xmax (Longitude): {xmax:.6f}°")
-    print(f"  Ymax (Latitude):  {ymax:.6f}°")
+    print(f"Xmin (Longitude): {xmin:.6f}°")
+    print(f"Ymin (Latitude):  {ymin:.6f}°")
+    print(f"Xmax (Longitude): {xmax:.6f}°")
+    print(f"Ymax (Latitude):  {ymax:.6f}°")
     print("="*45)
 
 if __name__ == "__main__":
-    # Replace with the path to your actual shapefile
+    # Replace with the path with actual shapefile
     sample_file = r"F:\Academics\CSE 617\Lab Tasks\Task 01\geoBoundaries-BGD-ADM0_simplified.shp" 
     
     if os.path.exists(sample_file):
