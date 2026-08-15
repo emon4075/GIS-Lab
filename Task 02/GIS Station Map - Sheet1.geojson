@@ -1,0 +1,265 @@
+{
+   "type": "FeatureCollection",
+   "features": [
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.796374,22.471064 ]
+    },
+    "properties": {
+    "Point_ID":1,
+    "Point_Name":"Station South-East Corner",
+    "Category":"Rail Line",
+    "Description":"End of station platform South-East end"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.796453,22.471145 ]
+    },
+    "properties": {
+    "Point_ID":2,
+    "Point_Name":"Platform North Corner",
+    "Category":"Platform",
+    "Description":"End of station Platform North"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.796356,22.471264 ]
+    },
+    "properties": {
+    "Point_ID":3,
+    "Point_Name":"Station Tola",
+    "Category":"Shop",
+    "Description":"Station Tola Shop"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.796238,22.471326 ]
+    },
+    "properties": {
+    "Point_ID":4,
+    "Point_Name":"Station North-East Corner",
+    "Category":"Station Road",
+    "Description":"End of Station North-East corner"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.795904,22.471222 ]
+    },
+    "properties": {
+    "Point_ID":5,
+    "Point_Name":"Station North 1",
+    "Category":"Station Road",
+    "Description":"End of station North Corner 1"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.794525,22.470944 ]
+    },
+    "properties": {
+    "Point_ID":6,
+    "Point_Name":"Station North Entrance",
+    "Category":"Entrance",
+    "Description":"Main Entrance"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.793961,22.470877 ]
+    },
+    "properties": {
+    "Point_ID":7,
+    "Point_Name":"Mosque",
+    "Category":"Mosque",
+    "Description":"Station Mosque"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.793653,22.470919 ]
+    },
+    "properties": {
+    "Point_ID":8,
+    "Point_Name":"Police Box",
+    "Category":"Police Box",
+    "Description":"Station Police Box"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.793622,22.470694 ]
+    },
+    "properties": {
+    "Point_ID":9,
+    "Point_Name":"Station North-West Entrance",
+    "Category":"Entrance",
+    "Description":"Station Zero Point Entrance"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.793552,22.470899 ]
+    },
+    "properties": {
+    "Point_ID":10,
+    "Point_Name":"Station Washroom",
+    "Category":"Washroom",
+    "Description":"Station Washroom"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.793438,22.470806 ]
+    },
+    "properties": {
+    "Point_ID":11,
+    "Point_Name":"Station North-West Corner",
+    "Category":"Station Road",
+    "Description":"Station North-West Corner"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.793344,22.470631 ]
+    },
+    "properties": {
+    "Point_ID":12,
+    "Point_Name":"Dutch Bangla Booth",
+    "Category":"Bank",
+    "Description":"Dutch Bangla Bank ATM booth"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.793498,22.470486 ]
+    },
+    "properties": {
+    "Point_ID":13,
+    "Point_Name":"Station West Entrance",
+    "Category":"Entrance",
+    "Description":"Station Teachers Club Entrance"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.793443,22.470325 ]
+    },
+    "properties": {
+    "Point_ID":14,
+    "Point_Name":"Station South-West Corner",
+    "Category":"Station Road",
+    "Description":"Teachers Club Corner"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.793679,22.470497 ]
+    },
+    "properties": {
+    "Point_ID":15,
+    "Point_Name":"Platform West Corner",
+    "Category":"Platform",
+    "Description":"Platform West Corner"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.794561,22.470641 ]
+    },
+    "properties": {
+    "Point_ID":16,
+    "Point_Name":"Platform Middle",
+    "Category":"Platform",
+    "Description":"Platform Middle"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.794825,22.470633 ]
+    },
+    "properties": {
+    "Point_ID":17,
+    "Point_Name":"Station South Entrance",
+    "Category":"Entrance",
+    "Description":"Station South Campus Bou Bajar Entrance"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.795069,22.470711 ]
+    },
+    "properties": {
+    "Point_ID":18,
+    "Point_Name":"Kalam Store",
+    "Category":"Shop",
+    "Description":"Kalam Store Shop"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.795407,22.470766 ]
+    },
+    "properties": {
+    "Point_ID":19,
+    "Point_Name":"Longor Khana",
+    "Category":"Shop",
+    "Description":"Longor Khana Shop"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ 91.795855,22.470857 ]
+    },
+    "properties": {
+    "Point_ID":20,
+    "Point_Name":"Station South Corner",
+    "Category":"South Side",
+    "Description":"Station South Campus Side Corner"
+    }
+  }
+]
+}

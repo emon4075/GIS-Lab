@@ -7,7 +7,7 @@ def task_01(filepath):
     # Open the shapefile strictly in Read-Binary ('rb') mode
     with open(filepath, 'rb') as f:
         header_bytes = f.read(100)
-        
+    
     if len(header_bytes) < 100:
         print("Error: File is too small to contain a standard valid shapefile header.")
         return

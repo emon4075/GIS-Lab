@@ -1,0 +1,21 @@
+Point_ID,Point_Name,Latitude,Longititude,Category,Description
+1,Station South-East Corner,22.471064,91.796374,Rail Line,End of station platform South-East end
+2,Platform North Corner,22.471145,91.796453,Platform,End of station Platform North
+3,Station Tola,22.471264,91.796356,Shop,Station Tola Shop
+4,Station North-East Corner,22.471326,91.796238,Station Road,End of Station North-East corner
+5,Station North 1,22.471222,91.795904,Station Road,End of station North Corner 1
+6,Station North Entrance,22.470944,91.794525,Entrance,Main Entrance
+7,Mosque,22.470877,91.793961,Mosque,Station Mosque
+8,Police Box,22.470919,91.793653,Police Box,Station Police Box
+9,Station North-West Entrance,22.470694,91.793622,Entrance,Station Zero Point Entrance
+10,Station Washroom,22.470899,91.793552,Washroom,Station Washroom
+11,Station North-West Corner,22.470806,91.793438,Station Road,Station North-West Corner
+12,Dutch Bangla Booth,22.470631,91.793344,Bank,Dutch Bangla Bank ATM booth
+13,Station West Entrance,22.470486,91.793498,Entrance,Station Teachers Club Entrance
+14,Station South-West Corner,22.470325,91.793443,Station Road,Teachers Club Corner
+15,Platform West Corner,22.470497,91.793679,Platform,Platform West Corner
+16,Platform Middle,22.470641,91.794561,Platform,Platform Middle
+17,Station South Entrance,22.470633,91.794825,Entrance,Station South Campus Bou Bajar Entrance
+18,Kalam Store,22.470711,91.795069,Shop,Kalam Store Shop
+19,Longor Khana,22.470766,91.795407,Shop,Longor Khana Shop
+20,Station South Corner,22.470857,91.795855,South Side,Station South Campus Side Corner
